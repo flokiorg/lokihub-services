@@ -1,0 +1,31 @@
+{
+  "flokicoin_explorer": [
+    {
+      "name": "Lokichain.info",
+      "url": "https://lokichain.info",
+      "description": "Your Gateway to Explore Lokichain"
+    },
+    {
+      "name": "Flokichain.info",
+      "url": "https://flokichain.info",
+      "description": "Flokicoin block explorer"
+    }
+  ],
+  "nostr_relay": [
+    {
+      "name": "Ohstr Relay",
+      "url": "wss://relay.ohstr.com",
+      "description": "High availability relay"
+    }
+  ],
+  "lsps": [
+    {
+      "name": "Flowgate",
+      "connection": "03f9c2b19d0f98217d7a89d45bacf48fc62e0b8643bda067dfd013ae5130da812f@195.201.235.46:5521",
+      "url": "https://flowgate.to",
+      "description": "Provide JIT channels & inbound liquidity"
+    }
+  ],
+  "swap_service": [],
+  "messageboard_nwc": []
+}
