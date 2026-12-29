@@ -1,4 +1,4 @@
 {
-  "version": "v0.1.2-alpha",
-  "releaseNotes": "Initial release of Lokihub Services."
+  "version": "0.5.0",
+  "releaseNotes": "Don’t upgrade before reading this: 0.5.0 needs a database reset."
 }
