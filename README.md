@@ -7,7 +7,15 @@
 
 # Lokihub Services
 
-This repository hosts static configuration and discovery files used by [Lokihub](https://github.com/flokiorg/lokihub).
+> **For Lokihub 0.4.0 only.** Since 0.5.0, Lokihub reads none of these files. This repository stays while hubs on
+> 0.4.0 read it. It takes fixes for them only, and no new services.
+
+This repository hosts the static configuration and discovery files that [Lokihub](https://github.com/flokiorg/lokihub) 0.4.0 reads.
+
+## Where to propose a service now
+
+*   **A relay or a block explorer**: a pull request to Lokihub, in [`internal/seed/seed.yaml`](https://github.com/flokiorg/lokihub/blob/main/internal/seed/seed.yaml).
+*   **An LSP**: announce it on Nostr. Lokihub finds it there. See [how announcements work](https://github.com/flokiorg/lokihub/blob/main/docs/lokihub-services.md#where-the-lsp-list-comes-from).
 
 ## Contents
 
@@ -19,7 +27,7 @@ This repository hosts static configuration and discovery files used by [Lokihub]
 
 ## Usage
 
-Lokihub fetches these files to provide up-to-date defaults and service options to users tailored for the Flokicoin ecosystem.
+Lokihub 0.4.0 fetches these files for its default services and options.
 
 ### Service Schemas
 
@@ -35,7 +43,7 @@ Most services use `url` for their web address:
 }
 ```
 
-**Suggesting a Messageboard**
+**Messageboards**
 
 Messageboards use `nwc` for the connection string (e.g., `nostr+walletconnect://...`):
 
@@ -47,9 +55,9 @@ Messageboards use `nwc` for the connection string (e.g., `nostr+walletconnect://
 }
 ```
 
-### Adding an LSP
+### LSP entries
 
-To add a Lightning Service Provider (LSP) to `services.json`, add an entry to the `lsps` array. Note that LSPs use `connection` for the connection string and `url` for the website:
+Lightning Service Providers (LSPs) are in the `lsps` array of `services.json`. They use `connection` for the connection string and `url` for the website:
 
 ```json
 {
@@ -62,13 +70,8 @@ To add a Lightning Service Provider (LSP) to `services.json`, add an entry to th
 
 ## Contributing
 
-We welcome contributions to the directory! To add or update a service:
+We take fixes for hubs on 0.4.0, such as an address that changed or a service that closed:
 
-1.  **Fork the repository.**
-2.  **Edit `services.json`** to include your service. Please ensure:
-    *   The `url` is valid and accessible.
-    *   The `description` is concise and accurate.
-    *   For LSPs, the `connection` is a valid Lightning connection string.
-3.  **Validate your JSON** to ensure there are no syntax errors.
-4.  **Submit a Pull Request** with a brief description of your changes.
-
+1.  **Edit the file**, usually `services.json`. Check that each `url` or `connection` works.
+2.  **Validate your JSON** to ensure there are no syntax errors.
+3.  **Open a pull request** on our own git server, as [CONTRIBUTING.md](CONTRIBUTING.md) says.
