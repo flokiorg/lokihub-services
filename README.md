@@ -1,9 +1,7 @@
-> [!IMPORTANT]
-> **This repository has moved to Flokicoin's own git server.**
-> Development of `lokihub-services` now happens at
-> `nostr://npub1lfwkfe3kt60wa3nqeysmwz3t7h7n3p0zpruqd7yzlqf500rnp68qxzkjuj/grasp.flokicoin.org/lokihub-services`,
-> with its full history. This GitHub copy stays readable, but new changes, issues and pull requests go to the new home.
-> To clone it: install [ngit](https://ngit.dev) and run `git clone nostr://npub1lfwkfe3kt60wa3nqeysmwz3t7h7n3p0zpruqd7yzlqf500rnp68qxzkjuj/grasp.flokicoin.org/lokihub-services`.
+> [!NOTE]
+> **Send changes as a pull request on GitHub.** We review and merge on Flokicoin's own git server, and a member brings
+> your pull request there for you, with your name on it. How it works: [CONTRIBUTING.md](CONTRIBUTING.md).
+> To clone it: `git clone https://github.com/flokiorg/lokihub-services`
 
 # Lokihub Services
 
@@ -74,4 +72,4 @@ We take fixes for hubs on 0.4.0, such as an address that changed or a service th
 
 1.  **Edit the file**, usually `services.json`. Check that each `url` or `connection` works.
 2.  **Validate your JSON** to ensure there are no syntax errors.
-3.  **Open a pull request** on our own git server, as [CONTRIBUTING.md](CONTRIBUTING.md) says.
+3.  **Open a pull request** on GitHub, as [CONTRIBUTING.md](CONTRIBUTING.md) says.
